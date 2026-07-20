@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+**/__pycache__/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# PyTorch
+*.pt
+*.pth
+
+# Binary/Data files
+*.xlsx
+*.csv
+*.npy
+*.pkl
+
+# Ignore everything under data
+data/*
+!data/*.py
+!data/*.txt
+
+# Generated outputs
+NBM/results/
+NBM/results(recent)/
+NBM/local_vs_fl_hilloftowie/
+NBM/local_vs_fl_kelmarsh/
+NBM/local_vs_fl_penmanshiel/
+NBM/gear_temp_results_kelmarsh/
+NBM/gear_temp_results_penmanshiel/
+NBM/logs/
+NBM/g/
+
+# Keep these result folders
+!NBM/turbine_results_kelmarsh/
+!NBM/turbine_results_penmanshiel/
+
+# Keep CSVs/PNGs in those folders
+!NBM/turbine_results_kelmarsh/*.csv
+!NBM/turbine_results_kelmarsh/*.png
+!NBM/turbine_results_penmanshiel/*.csv
+!NBM/turbine_results_penmanshiel/*.png
+
+# Training logs
+NBM/training_log.txt
+
+# ClientServer generated results
+ClientServer/fl_results/
+
+# Jupyter notebooks (if you don't want any notebooks)
+*.ipynb
+
+# Or, if you only want to ignore Untitled.ipynb
+# NBM/Untitled.ipynb
+
+# Optional: structure file
+structure.txt
